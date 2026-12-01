@@ -1,21 +1,101 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>About / Résumé — Brandon Sweat</title><link rel="stylesheet" href="assets/css/editorial.css"></head>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>About / Résumé — Brandon Sweat</title><link rel="stylesheet" href="assets/css/editorial.css"><style>
+.about-intro { max-width: 66ch; margin: 22px 0 0; line-height: 1.6; }
+.about-skills .r-section-title { font-size: 13px; }
+.about-skills .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.about-skills .skill-group-title { margin-bottom: 6px; }
+.about-skills p { margin: 0 0 8px; line-height: 1.5; color: var(--muted); }
+@media (max-width: 480px) {
+  .about-skills .skills-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
 <body>
 <header class="masthead" data-masthead></header>
 <main class="page" id="main">
 
 <article class="resume-doc clean-resume"><a class="resume-download" href="documents/resume.pdf" target="_blank" rel="noopener">Download PDF <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-<header class="r-header"><div><h1 class="r-name">Brandon Sweat</h1><div class="r-tagline">Cybersecurity / IT Consulting / Photography</div></div><div class="r-contact"><div><a href="mailto:brandonsweat@proton.me">brandonsweat@proton.me</a></div><div>St. George, UT</div></div></header>
-<section class="r-section"><h2 class="r-section-title">Experience</h2>
-<div class="r-entry"><div class="r-entry-header"><span class="r-role">IT Technician</span><span class="r-period">2024 - Present</span></div><div class="r-org">SkyWest Airlines - St. George, UT</div><ul class="r-bullets"><li>Perform hardware configuration, software troubleshooting, and enterprise network management across airport and operations environments.</li><li>Support end users, diagnose workstation issues, and coordinate with teams to keep critical systems operating.</li></ul></div>
-<div class="r-entry"><div class="r-entry-header"><span class="r-role">Head Coach</span><span class="r-period">2021 - 2024</span></div><div class="r-org">Contact Climbing Gym - St. George, UT</div><ul class="r-bullets"><li>Coached competitive youth athletes ages 6-18, designing individualized long-term training plans and periodized programming tailored to each athlete's goals and development stage.</li></ul></div>
-<div class="r-entry"><div class="r-entry-header"><span class="r-role">Gym Staff</span><span class="r-period">2019 - 2023</span></div><div class="r-org">Utah Tech Climbing Gym - St. George, UT</div><ul class="r-bullets"><li>Authored the gym's foundational safety standards and operational procedures, establishing protocols that remain in use today.</li></ul></div>
-<div class="r-entry"><div class="r-entry-header"><span class="r-role">Freelance Photographer</span><span class="r-period">2020 - Present</span></div><div class="r-org">Self-Employed - Southern Utah</div><ul class="r-bullets"><li>Portrait, couples, and landscape sessions across Zion, Bryce Canyon, Kanab, Snow Canyon, and surrounding areas.</li></ul></div>
+<header class="r-header"><div><h1 class="r-name">Brandon Sweat</h1><div class="r-tagline">Enterprise IT / Security Operations / Photography</div></div><div class="r-contact"><div><a href="mailto:brandonsweat@proton.me">brandonsweat@proton.me</a></div><div>St. George, UT</div></div></header>
+<p class="about-intro">I’m a Level 2 IT Technician at SkyWest in St. George, Utah. I support enterprise systems in a regulated aviation environment, investigate endpoint issues, and troubleshoot network access. Outside work, I use my security homelab to practice threat detection and incident response.</p>
+
+<section class="r-section about-skills">
+  <h2 class="r-section-title">Skills and technologies</h2>
+  <div class="skills-grid">
+    <div>
+      <h3 class="skill-group-title">Endpoint security</h3>
+      <p>Investigate malware, scareware, and potentially unwanted programs. Reimage and remediate affected Windows systems.</p>
+      <div class="skill-tags"><span class="tag">Malware investigation</span><span class="tag">System reimaging</span></div>
+    </div>
+    <div>
+      <h3 class="skill-group-title">Systems and identity</h3>
+      <p>Support Windows and Linux systems and work with Microsoft identity and endpoint management tools.</p>
+      <div class="skill-tags"><span class="tag">Active Directory</span><span class="tag">Azure</span><span class="tag">Intune</span><span class="tag">Microsoft Admin Portal</span><span class="tag">PowerShell</span></div>
+    </div>
+    <div>
+      <h3 class="skill-group-title">Networking</h3>
+      <p>Troubleshoot network authentication, access policies, and infrastructure connectivity.</p>
+      <div class="skill-tags"><span class="tag">ClearPass</span><span class="tag">NetDisco</span><span class="tag">Wireshark</span><span class="tag">Lumics</span></div>
+    </div>
+    <div>
+      <h3 class="skill-group-title">IT operations</h3>
+      <p>Document incidents and troubleshooting steps, coordinate escalations, and train new hires.</p>
+      <div class="skill-tags"><span class="tag">ServiceNow</span><span class="tag">Asset management</span><span class="tag">On-call support</span></div>
+    </div>
+    <div>
+      <h3 class="skill-group-title">Security homelab</h3>
+      <p>Build isolated virtual networks and practice endpoint monitoring, alert review, and incident response.</p>
+      <div class="skill-tags"><span class="tag">Proxmox VE</span><span class="tag">OPNsense</span><span class="tag">Wazuh SIEM</span><span class="tag">Ubuntu Server</span><span class="tag">Kali Linux</span><span class="tag">Docker</span></div>
+    </div>
+  </div>
 </section>
-<section class="r-section"><h2 class="r-section-title">Security Projects & Labs</h2><div class="r-entry"><div class="r-entry-header"><span class="r-role">Home Security Lab</span><span class="r-period">Ongoing</span></div><div class="r-org">Self-directed - Proxmox / pfSense / Kali Linux</div><ul class="r-bullets"><li>Built and maintain a virtualized attack/defend network environment for hands-on penetration testing practice.</li><li>Practice recon, exploitation, privilege escalation, network segmentation, and defensive thinking in controlled lab environments.</li></ul></div></section>
-<section class="r-section"><h2 class="r-section-title">Skills</h2><div class="skills-grid"><div><div class="skill-group-title">Security</div><div class="skill-tags"><span class="tag security">Nmap</span><span class="tag security">Metasploit</span><span class="tag security">Burp Suite</span><span class="tag">Wireshark</span><span class="tag">Hydra</span><span class="tag">Gobuster</span><span class="tag">BloodHound</span><span class="tag">OSINT</span></div></div><div><div class="skill-group-title">Systems & IT</div><div class="skill-tags"><span class="tag security">Windows AD & Azure AD</span><span class="tag security">Linux</span><span class="tag security">ClearPass</span><span class="tag">NetDisco</span><span class="tag">IPAM</span><span class="tag">TCP/IP Networking</span><span class="tag">Proxmox</span><span class="tag">Hardware Repair</span><span class="tag">Data Recovery</span></div></div><div><div class="skill-group-title">Other</div><div class="skill-tags"><span class="tag security">Python scripting</span><span class="tag">Bash</span><span class="tag">HTML / CSS</span><span class="tag">Photography</span><span class="tag">Lightroom</span><span class="tag">Client Comms</span></div></div></div></section>
-<section class="r-section"><h2 class="r-section-title">Training & Leadership</h2><div class="r-entry"><div class="r-entry-header"><span class="r-role">CompTIA Security+</span><span class="r-period">2024</span></div><div class="r-org">CompTIA - Certified</div></div><div class="r-entry"><div class="r-entry-header"><span class="r-role">TryHackMe - Top 5%</span><span class="r-period">Ongoing</span></div><div class="r-org">Self-directed cybersecurity training</div></div><div class="r-entry"><div class="r-entry-header"><span class="r-role">Utah Tech Cybersecurity Team - Vice President</span><span class="r-period">2022</span></div><div class="r-org">Competed in CTFs, organized club activities</div></div><div class="r-entry"><div class="r-entry-header"><span class="r-role">Utah Tech Students of Computer Science - Treasurer</span><span class="r-period">2022</span></div><div class="r-org">Managed club funds and grew the club to a thriving community</div></div></section>
+
+<section class="r-section">
+  <h2 class="r-section-title">Experience</h2>
+  <div class="r-entry">
+    <div class="r-entry-header"><span class="r-role">Level 2 IT Technician</span><span class="r-period">Jun 2024 – Present</span></div>
+    <div class="r-org">SkyWest Airlines — St. George, UT</div>
+    <ul class="r-bullets">
+      <li>Manage incidents, assets, and knowledge base articles in ServiceNow. Document troubleshooting procedures and escalation workflows.</li>
+      <li>Respond to time-sensitive operational incidents, including after-hours on-call support, and coordinate escalations.</li>
+      <li>Troubleshoot network authentication, ClearPass policies, and infrastructure connectivity using Lumics, Azure, and PowerShell.</li>
+    </ul>
+  </div>
+  <div class="r-entry">
+    <div class="r-entry-header"><span class="r-role">Head Coach</span><span class="r-period">Feb 2021 – Apr 2024</span></div>
+    <div class="r-org">Contact Climbing — St. George, UT</div>
+    <ul class="r-bullets"><li>Led training programs and taught climbing technique to athletes across skill levels.</li></ul>
+  </div>
+  <div class="r-entry">
+    <div class="r-entry-header"><span class="r-role">Gym Staff</span><span class="r-period">Oct 2019 – Jan 2023</span></div>
+    <div class="r-org">Utah Tech Climbing Gym — St. George, UT</div>
+    <ul class="r-bullets"><li>Developed training and safety standards and helped plan and build a competition-level climbing wall.</li></ul>
+  </div>
+</section>
+
+<section class="r-section">
+  <h2 class="r-section-title">Education and leadership</h2>
+  <div class="r-entry">
+    <div class="r-entry-header"><span class="r-role">Associate of Science</span></div>
+    <div class="r-org">Utah Tech University</div>
+    <ul class="r-bullets">
+      <li>Presidential academic full scholarship.</li>
+      <li>Students of Computer Science chair (2022) and treasurer (2021).</li>
+      <li>Cybersecurity club vice president (2022). Organized events and competed in CTFs.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="r-section">
+  <h2 class="r-section-title">Certifications</h2>
+  <div class="r-entry">
+    <ul class="r-bullets">
+      <li>Google Cybersecurity</li>
+      <li>Microsoft Office Specialist</li>
+      <li>Microsoft Technology Associate (MTA) Python</li>
+    </ul>
+  </div>
+</section>
 </article>
 </main>
 
