@@ -7,6 +7,16 @@
   <link rel="stylesheet" href="assets/css/editorial.css">
   <style>
     .post-list .article-body + .article-body { border-top: 1px solid var(--line); }
+    .journal-toggle { display: block; cursor: pointer; }
+    .journal-toggle::-webkit-details-marker { display: none; }
+    .journal-toggle .article-title { display: flex; align-items: baseline; gap: .35em; }
+    .journal-toggle .article-title::before {
+      content: ""; flex: 0 0 .16em; height: .16em; border: solid currentColor;
+      border-width: 0 1px 1px 0; transform: translateY(-.13em) rotate(-45deg);
+    }
+    .journal-entry[open] .article-title::before { transform: translateY(-.17em) rotate(45deg); }
+    .journal-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .journal-entry[open] .prose { margin-top: 16px; }
     .post-list .prose h3 { font-size: 28px; line-height: 1.2; letter-spacing: -.03em; font-weight: 500; margin: 34px 0 14px; }
     .post-list .prose h4 { margin: 20px 0 10px; }
   </style>
@@ -19,8 +29,9 @@
   <section class="post-list" aria-label="Journal posts">
     <article class="article-body" id="post-7" aria-labelledby="post-title-7">
       <p class="article-kicker">// TryHackMe / OSINT Writeup · Apr 2026</p>
-      <h2 class="article-title" id="post-title-7">TryHackMe: OhSINT - Open-Source Intelligence Walkthrough</h2>
-      <div class="prose">
+      <details class="journal-entry" open>
+        <summary class="journal-toggle"><h2 class="article-title" id="post-title-7">TryHackMe: OhSINT - Open-Source Intelligence Walkthrough</h2></summary>
+        <div class="prose">
         <div class="note"><strong>// Spoiler Warning:</strong> This writeup covers the full solution to TryHackMe's OhSINT room, including anything connected to the GitHub <em>OWoodfl1nt</em> and Twitter <em>@OWoodflint</em>. Stop here if you want to try it yourself first. Also let the record show I finished this room correctly the first time and then typo'd the final flag. Heartbreaking.</div>
 
         <h3>Overview</h3>
@@ -72,12 +83,14 @@
           <li>Hidden text in page source (white-on-white, zero-opacity, off-screen) is a real technique for both CTF flag hiding and malicious content obfuscation. Always worth checking the source when you're stuck.</li>
           <li>Don't start at the exploit layer. The answer is almost always in the content first.</li>
         </ul>
-      </div>
+        </div>
+      </details>
     </article>
     <article class="article-body" id="post-1" aria-labelledby="post-title-1">
       <p class="article-kicker">// Lab Setup / HomeLab · Mar 2025</p>
-      <h2 class="article-title" id="post-title-1">Building a Home Security Lab on a Budget</h2>
-      <div class="prose">
+      <details class="journal-entry" open>
+        <summary class="journal-toggle"><h2 class="article-title" id="post-title-1">Building a Home Security Lab on a Budget</h2></summary>
+        <div class="prose">
         <h3>Why Build a Home Lab?</h3>
         <p>Practicing on TryHackMe and HackTheBox is great, but having your own lab lets you break things, rebuild them, and get hands-on with real enterprise configurations - Active Directory, network segmentation, firewall rules - without paying for cloud time or worrying about scope.</p>
         <p>Total hardware cost for my setup: <em>under $200</em>, built around a used mini PC from eBay.</p>
@@ -125,12 +138,14 @@ iface vmbr1 inet static
           <li>Firewall rule testing and network traffic analysis with Wireshark</li>
         </ul>
         <div class="note"><strong>// Tip:</strong> Take Proxmox snapshots before and after major changes. Being able to roll back in seconds is one of the biggest advantages of a virtualized lab.</div>
-      </div>
+        </div>
+      </details>
     </article>
     <article class="article-body" id="post-3" aria-labelledby="post-title-3">
       <p class="article-kicker">// TryHackMe / CTF Writeup · Jan 2025</p>
-      <h2 class="article-title" id="post-title-3">TryHackMe: Mr. Robot CTF - Full Walkthrough</h2>
-      <div class="prose">
+      <details class="journal-entry" open>
+        <summary class="journal-toggle"><h2 class="article-title" id="post-title-3">TryHackMe: Mr. Robot CTF - Full Walkthrough</h2></summary>
+        <div class="prose">
         <h3>Overview</h3>
         <p>Mr. Robot is a medium-difficulty TryHackMe room themed around the TV show. There are three flags hidden on the machine. It involves web enumeration, brute-forcing a WordPress login, and a classic SUID privilege escalation via nmap's interactive mode.</p>
 
@@ -165,7 +180,8 @@ whoami
           <li>WordPress is a common attack surface in real engagements. Brute-force protections are often misconfigured or absent.</li>
           <li>SUID misconfigurations are one of the most common Linux privilege escalation vectors. <em>GTFObins</em> is your reference for exploiting them.</li>
         </ul>
-      </div>
+        </div>
+      </details>
     </article>
   </section>
 </main>

@@ -8,6 +8,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css?v=20261029-1" />
+  <script>
+    if (window.self !== window.top && new URLSearchParams(location.search).get('embed') === '1') {
+      document.documentElement.classList.add('embedded');
+    }
+  </script>
+  <style>
+    .embedded .site-header, .embedded .hero { display: none; }
+    .embedded .scanner-wrap { margin-top: 0; }
+  </style>
 </head>
 <body>
 
