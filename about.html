@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>About / Résumé — Brandon Sweat</title><link rel="stylesheet" href="assets/css/editorial.css"><style>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>About / Résumé — Brandon Sweat</title><link rel="stylesheet" href="assets/css/editorial.css?v=panel-accents"><style>
 .about-intro { max-width: 66ch; margin: 22px 0 0; line-height: 1.6; }
 .about-skills .r-section-title { font-size: 13px; }
-.about-skills .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.about-skills .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .about-skills .skill-group-title { margin-bottom: 6px; }
+.about-skills .tag { background: var(--paper); }
 .about-skills p { margin: 0 0 8px; line-height: 1.5; color: var(--muted); }
 @media (max-width: 480px) {
   .about-skills .skills-grid { grid-template-columns: 1fr; }
@@ -15,34 +16,34 @@
 <header class="masthead" data-masthead></header>
 <main class="page" id="main">
 
-<article class="resume-doc clean-resume"><a class="resume-download" href="documents/resume.pdf" target="_blank" rel="noopener">Download PDF <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-<header class="r-header"><div><h1 class="r-name">Brandon Sweat</h1><div class="r-tagline">Enterprise IT / Security Operations / Photography</div></div><div class="r-contact"><div><a href="mailto:brandonsweat@proton.me">brandonsweat@proton.me</a></div><div>St. George, UT</div></div></header>
+<article class="resume-doc clean-resume"><a class="resume-download" href="documents/resume.pdf" target="_blank" rel="noopener">Download résumé PDF <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<header class="r-header"><div><h1 class="r-name">Brandon Sweat</h1></div><div class="r-contact"><div><a href="mailto:brandonsweat@proton.me">brandonsweat@proton.me</a></div><div>St. George, UT</div></div></header>
 <p class="about-intro">I’m a Level 2 IT Technician at SkyWest in St. George, Utah. I support enterprise systems in a regulated aviation environment, investigate endpoint issues, and troubleshoot network access. Outside work, I use my security homelab to practice threat detection and incident response.</p>
 
 <section class="r-section about-skills">
   <h2 class="r-section-title">Skills and technologies</h2>
   <div class="skills-grid">
-    <div>
+    <div class="accent-panel tint-red">
       <h3 class="skill-group-title">Endpoint security</h3>
       <p>Investigate malware, scareware, and potentially unwanted programs. Reimage and remediate affected Windows systems.</p>
       <div class="skill-tags"><span class="tag">Malware investigation</span><span class="tag">System reimaging</span></div>
     </div>
-    <div>
+    <div class="accent-panel tint-blue">
       <h3 class="skill-group-title">Systems and identity</h3>
       <p>Support Windows and Linux systems and work with Microsoft identity and endpoint management tools.</p>
       <div class="skill-tags"><span class="tag">Active Directory</span><span class="tag">Azure</span><span class="tag">Intune</span><span class="tag">Microsoft Admin Portal</span><span class="tag">PowerShell</span></div>
     </div>
-    <div>
+    <div class="accent-panel tint-green">
       <h3 class="skill-group-title">Networking</h3>
       <p>Troubleshoot network authentication, access policies, and infrastructure connectivity.</p>
       <div class="skill-tags"><span class="tag">ClearPass</span><span class="tag">NetDisco</span><span class="tag">Wireshark</span><span class="tag">Lumics</span></div>
     </div>
-    <div>
+    <div class="accent-panel tint-yellow">
       <h3 class="skill-group-title">IT operations</h3>
       <p>Document incidents and troubleshooting steps, coordinate escalations, and train new hires.</p>
       <div class="skill-tags"><span class="tag">ServiceNow</span><span class="tag">Asset management</span><span class="tag">On-call support</span></div>
     </div>
-    <div>
+    <div class="accent-panel tint-purple">
       <h3 class="skill-group-title">Security homelab</h3>
       <p>Build isolated virtual networks and practice endpoint monitoring, alert review, and incident response.</p>
       <div class="skill-tags"><span class="tag">Proxmox VE</span><span class="tag">OPNsense</span><span class="tag">Wazuh SIEM</span><span class="tag">Ubuntu Server</span><span class="tag">Kali Linux</span><span class="tag">Docker</span></div>
