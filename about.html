@@ -1,6 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>About / Résumé — Brandon Sweat</title><link rel="stylesheet" href="assets/css/editorial.css?v=panel-accents"><style>
+.about-resume.clean-resume { margin-top: 0; }
+.about-resume .r-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 24px;
+  padding: clamp(20px, 3vw, 36px) 0;
+}
+.about-resume .r-name { line-height: 1.05; }
+.about-resume .r-contact { margin: 0; }
+.about-resume .resume-download { margin: 4px 0 0 auto; padding: 2px 0; }
+.about-skills .accent-panel {
+  background: color-mix(in srgb, var(--panel-tint) 34%, var(--paper));
+  border-inline-start-color: color-mix(in srgb, var(--panel-accent) 42%, var(--paper));
+}
+@media (max-width: 650px) {
+  .about-resume .r-header { flex-direction: column; align-items: flex-start; }
+  .about-resume .resume-download { margin-left: 0; }
+}
 .about-intro { max-width: 66ch; margin: 22px 0 0; line-height: 1.6; }
 .about-skills .r-section-title { font-size: 13px; }
 .about-skills .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
@@ -16,8 +35,15 @@
 <header class="masthead" data-masthead></header>
 <main class="page" id="main">
 
-<article class="resume-doc clean-resume"><a class="resume-download" href="documents/resume.pdf" target="_blank" rel="noopener">Download résumé PDF <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-<header class="r-header"><div><h1 class="r-name">Brandon Sweat</h1></div><div class="r-contact"><div><a href="mailto:brandonsweat@proton.me">brandonsweat@proton.me</a></div><div>St. George, UT</div></div></header>
+<article class="resume-doc clean-resume about-resume">
+<header class="r-header">
+  <h1 class="r-name">Brandon Sweat</h1>
+  <div class="r-contact">
+    <div><a href="mailto:brandonsweat@proton.me">brandonsweat@proton.me</a></div>
+    <div>St. George, UT</div>
+    <a class="resume-download" href="documents/resume.pdf" target="_blank" rel="noopener">Download résumé PDF <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false"><path d="M3 13 13 3M3 3h10v10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</header>
 <p class="about-intro">I’m a Level 2 IT Technician at SkyWest in St. George, Utah. I support enterprise systems in a regulated aviation environment, investigate endpoint issues, and troubleshoot network access. Outside work, I use my security homelab to practice threat detection and incident response.</p>
 
 <section class="r-section about-skills">
